@@ -1,0 +1,425 @@
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html {
+  height: 100vh;
+  width: 100dvw;
+  background: #fcefdc;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  font-family: "Playfair Display", serif;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: calc(100vh - 20px);
+  position: relative;
+}
+
+/* Logo del catálogo */
+.catalog-title {
+  margin-bottom: 5px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.lariluz-logo {
+  height: 130px;
+  width: auto;
+  max-width: 480px;
+  object-fit: contain;
+  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+/* Páginas del flipbook */
+.page {
+  background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  border: 1px solid #e9ecef;
+}
+
+.page-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+}
+
+/* Página de portada */
+.cover-page {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.cover-logo {
+  font-family: "Dancing Script", cursive;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.logo-lari {
+  color: #e67e22;
+}
+
+.logo-candle {
+  font-size: 2.5rem;
+  margin: 0 10px;
+}
+
+.logo-luz {
+  color: #27ae60;
+}
+
+.cover-subtitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #e67e22;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.cover-subtitle2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f39c12;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.cover-subtitle3 {
+  font-size: 1.2rem;
+  color: #bdc3c7;
+  margin-bottom: 30px;
+}
+
+.cover-description {
+  font-family: "Dancing Script", cursive;
+  font-size: 1.8rem;
+  color: #27ae60;
+  font-weight: 700;
+}
+
+/* Páginas de productos */
+.product-page {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ecf0f1 0%, #bdc3c7 100%);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-page:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.product-category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.2rem;
+  color: #27ae60;
+  font-weight: 700;
+}
+
+.product-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.product-page:hover .product-image img {
+  transform: scale(1.1);
+}
+
+.product-info {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 280px;
+}
+
+.product-name {
+  font-family: "Dancing Script", cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.product-price {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e74c3c;
+  margin-bottom: 10px;
+}
+
+.product-details {
+  margin-bottom: 10px;
+}
+
+.product-details p {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+  margin: 2px 0;
+}
+
+.wholesale-price {
+  font-size: 0.9rem;
+  color: #27ae60;
+  font-weight: 600;
+  background: rgba(39, 174, 96, 0.1);
+  padding: 5px 10px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .catalog-title h1 {
+    font-size: 2rem;
+  }
+  
+  .cover-subtitle {
+    font-size: 1.8rem;
+  }
+  
+  .cover-subtitle2 {
+    font-size: 1.5rem;
+  }
+  
+  .product-name {
+    font-size: 1.5rem;
+  }
+  
+  .product-price {
+    font-size: 1.4rem;
+  }
+}
+
+/* Estilos para hotspots (zonas clicables) */
+.hotspot {
+  transition: all 0.3s ease;
+  background: rgba(37, 211, 102, 0.1);
+  border: 1px solid rgba(37, 211, 102, 0.3);
+}
+
+.hotspot:hover {
+  background: rgba(37, 211, 102, 0.2);
+  border: 1px solid rgba(37, 211, 102, 0.5);
+  transform: scale(1.02);
+}
+
+/* Footer con redes sociales */
+.footer {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 40px;
+  padding: 30px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  text-align: center;
+}
+
+.footer h3 {
+  color: #2c3e50;
+  font-family: "Dancing Script", cursive;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.social-link-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.social-link-logo:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.social-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Ajustes para el flipbook en pantallas pequeñas */
+@media (max-width: 1024px) {
+  .container {
+    padding: 5px;
+  }
+  
+  .catalog-title {
+    margin-bottom: 4px;
+    margin-top: 15px;
+  }
+  
+  .lariluz-logo {
+    height: 114px;
+  }
+  
+  .footer {
+    margin-top: 30px;
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 2px;
+  }
+  
+  .catalog-title {
+    margin-bottom: 3px;
+    margin-top: 10px;
+  }
+  
+  .lariluz-logo {
+    height: 98px;
+  }
+  
+  .footer {
+    margin-top: 20px;
+    padding: 20px 10px;
+  }
+  
+  .footer h3 {
+    font-size: 1.5rem;
+  }
+  
+  .social-links {
+    gap: 25px;
+  }
+  
+  .social-link-logo {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .social-logo {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* Limitadores de scroll robustos */
+.stf__parent {
+  max-height: 100vh !important;
+  overflow: hidden !important;
+}
+
+.stf__block {
+  max-height: 100vh !important;
+  overflow: hidden !important;
+}
+
+/* Prevenir scroll en elementos del flipbook */
+.page-flip-book {
+  max-height: calc(100vh - 200px) !important;
+  overflow: hidden !important;
+}
+
+/* Limitador adicional para el contenedor principal */
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: contain;
+}
+
+body {
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
