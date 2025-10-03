@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/', // Para GitHub Pages, ajusta esto si tu repositorio no está en la raíz
+  base: '/lariluz/', // Para GitHub Pages con repositorio específico
 })
